@@ -1,0 +1,9 @@
+{
+  "appId": "com.classpulse.campus",
+  "appName": "ClassPulse",
+  "webDir": "dist",
+  "bundledWebRuntime": false,
+  "server": {
+    "androidScheme": "https"
+  }
+}

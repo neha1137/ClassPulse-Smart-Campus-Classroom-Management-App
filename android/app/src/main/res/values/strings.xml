@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">ClassPulse</string>
+    <string name="title_activity_main">ClassPulse</string>
+    <string name="package_name">com.classpulse.campus</string>
+    <string name="custom_url_scheme">com.classpulse.campus</string>
+</resources>
