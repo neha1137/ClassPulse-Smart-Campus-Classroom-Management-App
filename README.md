@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # ClassPulse – Android app (JavaScript + Capacitor)
 
 This project converts the supplied single-file React/HTML application into a Vite + React project that can be packaged for Android with Capacitor.
@@ -73,3 +74,6 @@ Then run the app again from Android Studio.
 4. This starter package contains the web source and Capacitor configuration. The native `android/` project is generated locally by `npx cap add android` after dependencies are installed.
 5. The original HTML included browser CDN scripts for React, Babel, Tailwind and Leaflet. React, Leaflet, Tailwind and Capacitor Geolocation are now project dependencies and bundled during the production build. Google Fonts remain an optional online font resource; system font fallbacks are defined.
 6. Review the original campus data and test all map markers, check-in flows and admin editing before deployment.
+=======
+# ClassPulse-Smart-Campus-Classroom-Management-App
+>>>>>>> bca9e8d0410e1b18eab3d0ae27ea313e0bb7d7bf
